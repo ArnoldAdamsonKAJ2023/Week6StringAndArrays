@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week6StringsAndArrays", "Week6StringsAndArrays\Week6StringsAndArrays.csproj", "{73F06A23-904D-4B92-A4B6-54CEA47B9A08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arrays", "Arrays\Arrays.csproj", "{8D8F2328-7564-4694-8A3D-7841A639C241}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73F06A23-904D-4B92-A4B6-54CEA47B9A08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73F06A23-904D-4B92-A4B6-54CEA47B9A08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73F06A23-904D-4B92-A4B6-54CEA47B9A08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73F06A23-904D-4B92-A4B6-54CEA47B9A08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D8F2328-7564-4694-8A3D-7841A639C241}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D8F2328-7564-4694-8A3D-7841A639C241}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D8F2328-7564-4694-8A3D-7841A639C241}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D8F2328-7564-4694-8A3D-7841A639C241}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
